@@ -62,4 +62,4 @@ Unique random seeds are trivial. Since the algorithm we use is xorshift, simply 
 For communication, all units are searched for correct signals in a multi-cycle linear scan. Once one is found, the orchestrator broadcasts that it is ready to receive. The permutation unit receives this bit; then it scans to determine which unit has found the needed vector and uses that information to decide what snapshot to use. From there, it communicates, bit by bit, to the orchestrator, which uses the received bits to broadcast to some hardware output (in our design, UART is used).
 
 ## Results
-Our implementation running on the Cyclone GX Starter Kit manages to beat an optimized, single-core implementation of the same algorithm on a Core Ultra 7 155h (when adjusted for Fmax).
+Our implementation running on the Cyclone GX Starter Kit manages to beat an optimized, single-core implementation of the same algorithm on a Core Ultra 7 155h.
