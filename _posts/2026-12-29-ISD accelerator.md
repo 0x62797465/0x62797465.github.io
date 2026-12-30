@@ -5,7 +5,7 @@ chall_description:
 points: 0
 solves: 0
 tags: dev
-date: 2026-06-25
+date: 2026-12-29
 comments: false
 ---
 
